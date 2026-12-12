@@ -269,3 +269,7 @@ WCAG 2.2 AAA checks in the light and the dark color scheme
 of `@webship-js/drupal-core-steps`, as the accounts the site build creates;
 `tests/README.md` has the full install, from a DDEV site to a green run, and
 the test accounts.
+
+## Sponsor
+
+This project is free and open source. If it helps your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps the Webship projects working with every new Drupal release.

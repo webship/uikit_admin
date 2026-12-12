@@ -11,6 +11,12 @@
     ],
     "homepage": "https://www.drupal.org/project/uikit_admin",
     "license": "GPL-2.0-or-later",
+    "funding": [
+        {
+            "type": "other",
+            "url": "https://webship.co/sponsor"
+        }
+    ],
     "require": {
         "drupal/core": "^11.4.8 || ^12"
     },
